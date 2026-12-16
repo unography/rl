@@ -1,21 +1,21 @@
 {
-  "last_updated": "2026-12-16T08:24:57.231570+00:00",
+  "last_updated": "2026-12-16T23:53:06.387598+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
       "runs_with_data": 6,
-      "total_workflow_runs": 61,
+      "total_workflow_runs": 64,
       "total_success": 54,
-      "total_failure": 7,
-      "success_rate": 88.5
+      "total_failure": 10,
+      "success_rate": 84.4
     },
     "last_30_days": {
       "days": 30,
       "runs_with_data": 27,
-      "total_workflow_runs": 276,
+      "total_workflow_runs": 279,
       "total_success": 243,
-      "total_failure": 33,
-      "success_rate": 88.0
+      "total_failure": 36,
+      "success_rate": 87.1
     }
   },
   "history": [
@@ -23,119 +23,119 @@
       "date": "2026-12-16",
       "orchestrator_ran": true,
       "orchestrator_status": "queued",
-      "orchestrator_url": "https://github.com/unography/rl/actions/runs/49695784534",
-      "orchestrator_run_id": 49695784534,
+      "orchestrator_url": "https://github.com/unography/rl/actions/runs/49847427136",
+      "orchestrator_run_id": 49847427136,
       "workflows": {
         "test-linux.yml": {
           "status": "skipped",
           "conclusion": "skipped",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080611540",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597232544",
           "display_name": "Linux Tests"
         },
         "test-linux-llm.yml": {
           "status": "skipped",
           "conclusion": "skipped",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080610830",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597222617",
           "display_name": "LLM Tests"
         },
         "test-linux-habitat.yml": {
           "status": "skipped",
           "conclusion": "skipped",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080611002",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597222697",
           "display_name": "Habitat Tests"
         },
         "test-linux-tutorials.yml": {
           "status": "success",
           "conclusion": "success",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080612512",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597219983",
           "display_name": "Tutorials Tests"
         },
         "test-linux-examples.yml": {
           "status": "success",
           "conclusion": "success",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080612020",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597219838",
           "display_name": "Examples Tests"
         },
         "test-linux-sota.yml": {
           "status": "success",
           "conclusion": "success",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080612636",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597220599",
           "display_name": "SOTA Tests"
         },
         "test-linux-libs.yml": {
           "status": "skipped",
           "conclusion": "skipped",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080611988",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597225433",
           "display_name": "Libs Tests"
         },
         "test-windows-optdepts.yml": {
           "status": "success",
           "conclusion": "success",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080612702",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597220348",
           "display_name": "Windows Tests"
         },
         "lint.yml": {
           "status": "success",
           "conclusion": "success",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080612148",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597220203",
           "display_name": "Lint"
         },
         "docs.yml": {
           "status": "success",
           "conclusion": "success",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080612705",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597220485",
           "display_name": "Documentation"
         },
         "benchmarks.yml": {
           "status": "success",
           "conclusion": "success",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080608639",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597219685",
           "display_name": "Benchmarks"
         },
         "validate-test-partitioning.yml": {
           "status": "success",
           "conclusion": "success",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080609546",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597220062",
           "display_name": "Test Partitioning"
         },
         "nightly_build.yml": {
           "status": "skipped",
           "conclusion": "skipped",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080612211",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597224106",
           "display_name": "Nightly Build"
         },
         "build-wheels-linux.yml": {
-          "status": "success",
-          "conclusion": "success",
-          "url": "https://github.com/unography/rl/actions/runs/49695784534/job/153080611535",
+          "status": "failure",
+          "conclusion": "failure",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153597220695",
           "display_name": "Wheels (Linux)"
         },
         "build-wheels-m1.yml": {
-          "status": "skipped",
-          "conclusion": null,
-          "url": null,
+          "status": "failure",
+          "conclusion": "failure",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153598479505",
           "display_name": "Wheels (M1)"
         },
         "build-wheels-windows.yml": {
-          "status": "skipped",
-          "conclusion": null,
-          "url": null,
+          "status": "failure",
+          "conclusion": "failure",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153599440193",
           "display_name": "Wheels (Windows)"
         },
         "build-wheels-aarch64-linux.yml": {
-          "status": "skipped",
-          "conclusion": null,
-          "url": null,
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/unography/rl/actions/runs/49847427136/job/153600267226",
           "display_name": "Wheels (Aarch64)"
         }
       },
       "summary": {
         "total": 17,
         "success": 9,
-        "failure": 0,
-        "skipped": 8,
+        "failure": 3,
+        "skipped": 5,
         "other": 0,
-        "success_rate": 100.0
+        "success_rate": 75.0
       }
     },
     {
