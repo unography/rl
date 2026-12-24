@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:05:47.642172+00:00",
+  "last_updated": "2026-12-24T22:37:25.103701+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
@@ -22,7 +22,7 @@
     {
       "date": "2026-12-24",
       "orchestrator_ran": true,
-      "orchestrator_status": "pending",
+      "orchestrator_status": "queued",
       "orchestrator_url": "https://github.com/unography/rl/actions/runs/51590303734",
       "orchestrator_run_id": 51590303734,
       "workflows": {
